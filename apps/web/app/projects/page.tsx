@@ -1,0 +1,2 @@
+import SiteShell from "../../components/site-shell";import ProjectGallery from "../../components/project-gallery";import Link from "next/link";
+export default function Projects(){return <SiteShell><section className="pageContent"><div className="pageHeading"><div><h1>Your projects</h1><p>A home for everything you?re building.</p></div><Link className="primaryButton" href="/projects/new">? New project</Link></div><ProjectGallery/></section></SiteShell>}

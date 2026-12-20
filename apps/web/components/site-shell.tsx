@@ -1,0 +1,3 @@
+import Link from "next/link";
+import ThemeToggle from "./theme-toggle";
+export default function SiteShell({children}:{children:React.ReactNode}){return <div className="siteShell"><header className="siteHeader"><Link href="/" className="wordmark">forma<span>?</span></Link><nav><Link href="/projects">Projects</Link><Link href="/templates">Templates</Link><Link href="/settings">Settings</Link></nav><div><ThemeToggle/><Link href="/sign-in">Sign in</Link><Link className="primaryButton" href="/projects/new">New project</Link></div></header>{children}<footer className="siteFooter">Made for your next idea.<span>Frontend demo ? All data stays on this page</span></footer></div>}
